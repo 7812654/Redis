@@ -1,0 +1,6 @@
+*.log
+*.rdb
+*.aof
+__pycache__/
+*.pyc
+.venv/

@@ -1,0 +1,50 @@
+==========================================
+Redis Monitor Report
+Time: 2026-12-15 17:26:27
+Host: 127.0.0.1:6379
+==========================================
+[PROCESS] OK, PID: 60645 60665 
+[CONN] PING: PONG
+[MEMORY] used_memory: 1.85M (1944168 bytes)
+[MEMORY] maxmemory: 536870912 bytes, usage: 0%
+[CACHE] keyspace_hits: 2, keyspace_misses: 3, hit_rate: 40.00%
+[CACHE] WARNING: hit rate < 70%
+[CLIENTS] connected_clients: 1, maxclients: 10000
+[PERSIST] rdb_last_bgsave_status: ok
+[PERSIST] aof_enabled: 1, aof_last_bgrewrite_status: ok
+==========================================
+Report saved to: /root/Redis/reports/monitor_report.txt
+==========================================
+Redis Monitor Report
+Time: 2026-12-15 17:27:37
+Host: 127.0.0.1:6379
+==========================================
+[PROCESS] OK, PID: 60645 60665 
+[CONN] PING: PONG
+[MEMORY] used_memory: 1.85M (1944168 bytes)
+[MEMORY] maxmemory: 536870912 bytes, usage: 0.36%
+./redis_monitor.sh: 第 46 行:[: 0.36: 期待整数表达式
+[CACHE] keyspace_hits: 2, keyspace_misses: 3, hit_rate: 40.00%
+[CACHE] WARNING: hit rate < 70%
+[CLIENTS] connected_clients: 1, maxclients: 10000
+./redis_monitor.sh: 第 67 行:[: 0.01: 期待整数表达式
+[PERSIST] rdb_last_bgsave_status: ok
+[PERSIST] aof_enabled: 1, aof_last_bgrewrite_status: ok
+==========================================
+Report saved to: /root/Redis/reports/monitor_report.txt
+==========================================
+Redis Monitor Report
+Time: 2026-12-15 17:28:47
+Host: 127.0.0.1:6379
+==========================================
+[PROCESS] OK, PID: 60645 60665 
+[CONN] PING: PONG
+[MEMORY] used_memory: 1.85M (1944168 bytes)
+[MEMORY] maxmemory: 536870912 bytes, usage: 0.36%
+[CACHE] keyspace_hits: 2, keyspace_misses: 3, hit_rate: 40.00%
+[CACHE] WARNING: hit rate < 70%
+[CLIENTS] connected_clients: 1, maxclients: 10000
+[PERSIST] rdb_last_bgsave_status: ok
+[PERSIST] aof_enabled: 1, aof_last_bgrewrite_status: ok
+==========================================
+Report saved to: /root/Redis/reports/monitor_report.txt
